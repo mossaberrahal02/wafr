@@ -1,0 +1,12 @@
+# Wafr Take-Home Assessment - Python dependencies
+# Minimum floors (below) install cleanly on Python 3.9+ and run the notebook unchanged.
+# Tested with: Python 3.12, duckdb 1.5.4, pandas 3.0.3, numpy 2.5.0, matplotlib 3.11.0.
+
+duckdb>=1.0
+pandas>=2.0
+numpy>=1.23
+matplotlib>=3.5
+
+# tools to open/run the notebook
+jupyter>=1.0
+ipykernel>=6.0

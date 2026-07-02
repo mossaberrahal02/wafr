@@ -1,0 +1,98 @@
+merchant_id,merchant_name,city,created_at
+1,Merchant_001,Casablanca,2023-11-21
+2,Merchant_002,Casablanca,2023-09-15
+3,Merchant_003,Casablanca,2023-09-04
+4,Merchant_004,Casablanca,2023-12-04
+5,Merchant_005,Casablanca,2023-10-06
+6,Merchant_006,Casablanca,2023-10-02
+7,Merchant_007,Casablanca,2023-09-29
+8,Merchant_008,Casablanca,2023-09-18
+9,Merchant_009,Casablanca,2023-12-04
+10,Merchant_010,Casablanca,2023-09-14
+11,Merchant_011,Ain Sebaa,2023-12-26
+12,Merchant_012,Ain Sebaa,2024-01-03
+13,Merchant_013,Ain Sebaa,2023-12-09
+14,Merchant_014,Ain Sebaa,2023-10-12
+15,Merchant_015,Ain Sebaa,2023-12-15
+16,Merchant_016,Ain Sebaa,2023-11-24
+17,Merchant_017,Ain Sebaa,2023-10-05
+18,Merchant_018,Ain Sebaa,2023-10-04
+19,Merchant_019,Hay Hassani,2023-11-12
+20,Merchant_020,Hay Hassani,2023-11-28
+21,Merchant_021,Hay Hassani,2023-11-30
+22,Merchant_022,Hay Hassani,2024-01-04
+23,Merchant_023,Hay Hassani,2024-01-17
+24,Merchant_024,Hay Hassani,2023-11-04
+25,Merchant_025,Hay Hassani,2024-01-11
+26,Merchant_026,Rabat,2023-10-10
+27,Merchant_027,Rabat,2023-12-15
+28,Merchant_028,Rabat,2023-12-07
+29,Merchant_029,Rabat,2023-12-13
+30,Merchant_030,Rabat,2023-11-23
+31,Merchant_031,Rabat,2023-11-07
+32,Merchant_032,Rabat,2023-10-13
+33,Merchant_033,Rabat,2023-11-11
+34,Merchant_034,Rabat,2023-11-29
+35,Merchant_035,Rabat,2023-10-20
+36,Merchant_036,Sale,2023-10-15
+37,Merchant_037,Sale,2024-01-20
+38,Merchant_038,Sale,2023-11-04
+39,Merchant_039,Sale,2024-01-12
+40,Merchant_040,Sale,2023-12-08
+41,Merchant_041,Sale,2023-11-27
+42,Merchant_042,Sale,2023-11-19
+43,Merchant_043,Sale,2023-11-03
+44,Merchant_044,Temara,2023-11-28
+45,Merchant_045,Temara,2023-12-14
+46,Merchant_046,Temara,2023-11-14
+47,Merchant_047,Temara,2023-11-12
+48,Merchant_048,Temara,2023-12-19
+49,Merchant_049,Marrakech,2023-08-25
+50,Merchant_050,Marrakech,2023-10-31
+51,Merchant_051,Marrakech,2023-10-28
+52,Merchant_052,Marrakech,2023-10-07
+53,Merchant_053,Marrakech,2023-08-12
+54,Merchant_054,Marrakech,2023-11-26
+55,Merchant_055,Marrakech,2023-12-16
+56,Merchant_056,Marrakech,2023-09-01
+57,Merchant_057,Marrakech,2023-11-05
+58,Merchant_058,Marrakech,2023-08-21
+59,Merchant_059,Marrakech,2023-12-20
+60,Merchant_060,Marrakech,2023-10-15
+61,Merchant_061,Gueliz,2024-01-15
+62,Merchant_062,Gueliz,2023-12-20
+63,Merchant_063,Gueliz,2023-12-19
+64,Merchant_064,Gueliz,2023-11-16
+65,Merchant_065,Gueliz,2023-12-13
+66,Merchant_066,Gueliz,2023-10-25
+67,Merchant_067,Gueliz,2023-12-30
+68,Merchant_068,Gueliz,2023-10-09
+69,Merchant_069,Fes,2023-09-06
+70,Merchant_070,Fes,2023-11-24
+71,Merchant_071,Fes,2023-09-30
+72,Merchant_072,Fes,2023-12-08
+73,Merchant_073,Fes,2023-10-08
+74,Merchant_074,Fes,2023-09-11
+75,Merchant_075,Fes,2023-12-19
+76,Merchant_076,Fes,2023-09-30
+77,Merchant_077,Fes,2023-12-20
+78,Merchant_078,Fes,2023-09-13
+79,Merchant_079,Meknes,2023-11-18
+80,Merchant_080,Meknes,2023-11-05
+81,Merchant_081,Meknes,2023-11-28
+82,Merchant_082,Meknes,2023-12-21
+83,Merchant_083,Meknes,2024-01-15
+84,Merchant_084,Meknes,2023-11-16
+85,Merchant_085,Meknes,2023-10-21
+86,Merchant_086,Meknes,2023-11-17
+87,Merchant_087,Agadir,2024-04-02
+88,Merchant_088,Agadir,2024-03-28
+89,Merchant_089,Agadir,2024-03-30
+90,Merchant_090,Agadir,2024-03-24
+91,Merchant_091,Agadir,2024-04-10
+92,Merchant_092,Agadir,2024-03-27
+93,Merchant_093,Inezgane,2024-04-11
+94,Merchant_094,Inezgane,2024-04-01
+95,Merchant_095,Inezgane,2024-03-30
+96,Merchant_096,Inezgane,2024-04-08
+999,Boutique_999,Casablanca,2023-12-01
